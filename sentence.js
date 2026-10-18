@@ -17,12 +17,7 @@ function convertBreakTagsToNewlines(text) {
 function renderCurrentOkMarker() {
   if (!currentSentence) return;
   const okMark = yesMarks[currentSentence.en] ? " ☆" : "";
-  const isMemo = fileParam === "memo";
-  enEl.classList.toggle("memo-sentence", isMemo);
-  document.getElementById("sentence-frame").classList.toggle("memo-sentence-frame", isMemo);
-  enEl.textContent = isMemo
-    ? ""
-    : `${convertBreakTagsToNewlines(currentSentence.en)}${okMark}`;
+  enEl.textContent = `${convertBreakTagsToNewlines(currentSentence.en)}${okMark}`;
 }
 
 function presentSentenceByEn(en, shouldCount = true, shouldAnimate = true, hideJp = false) {

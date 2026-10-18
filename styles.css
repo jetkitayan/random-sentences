@@ -132,10 +132,6 @@ button.is-locked {
   margin-top: -40px;
 }
 
-#sentence-frame.memo-sentence-frame {
-  margin-top: -40px;
-}
-
 #sentence-jp,
 #sentence-en {
   font-size: 42px;
@@ -153,10 +149,6 @@ button.is-locked {
   min-height: 3.2em;
   margin-top: 1.2em;
   transition: opacity 0.12s linear;
-}
-
-#sentence-en.memo-sentence {
-  display: none;
 }
 
 #last-shown {
